@@ -10,7 +10,7 @@ o Claude a cortar direito, e o **legendador**, que queima a legenda na tela.
 **1. Baixe o repositório** (botão verde `Code` e depois `Download ZIP`), ou clone:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/editor-de-video-claude.git
+git clone https://github.com/bernardreacher/editor-de-video-claude.git
 cd editor-de-video-claude
 ```
 
