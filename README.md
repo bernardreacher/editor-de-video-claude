@@ -14,12 +14,16 @@ git clone https://github.com/bernardreacher/editor-de-video-claude.git
 cd editor-de-video-claude
 ```
 
-**2. Instale a skill:**
+**2. Instale as skills:**
 
 ```bash
 mkdir -p ~/.claude/skills
 cp -r skills/editor-de-video ~/.claude/skills/
+cp -r skills/gerente-de-operacao ~/.claude/skills/
 ```
+
+São duas: o **editor de vídeo**, que corta e legenda, e o **gerente de operação**, que orquestra
+vários agentes, decide o que roda hoje e corrige a instrução do agente que errou.
 
 **3. Instale as ferramentas:**
 
